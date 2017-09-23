@@ -7,6 +7,10 @@
 
 - [千字文](http://www.bangnishouji.com/guoxue/201305/1336.html)
 
+## 识数
+
+- [http://www.360doc.com/content/14/0614/22/14421628_386663312.shtml](http://www.360doc.com/content/14/0614/22/14421628_386663312.shtml)
+
 ## 儿童性教育
 
 - 《我也要站着尿尿》
